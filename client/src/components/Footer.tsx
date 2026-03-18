@@ -77,8 +77,8 @@ const Footer: React.FC = () => {
               <h4 className="text-lg font-semibold">Customer Service</h4>
               <div className="space-y-2">
                 <p className="text-gray-400">Email: admin@time2cart.com</p>
-                <p className="text-gray-400">Phone: +91 85250 03259</p>
-                <p className="text-gray-400">WhatsApp: +91 85250 03259</p>
+                <p className="text-gray-400">Phone: +91 85250 03295</p>
+                <p className="text-gray-400">WhatsApp: +91 85250 03295</p>
                 <p className="text-gray-400 text-sm">
                   Mon-Sat: 9:30 AM - 6:00 PM<br />
                   Sunday: 9:30 AM - 1:30 PM
